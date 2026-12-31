@@ -78,7 +78,7 @@ The Nassau Candy wants to identify its most profitable products and improve the 
 - Total cost and profit per unit
 - Interactive date and division filters
 
-![Division Overview](screenshots/01_business_overview_division.png)
+01_business_overview_division..png
 
 ### 2. Business Overview – Product
 
@@ -87,7 +87,7 @@ The Nassau Candy wants to identify its most profitable products and improve the 
 - Top 5 products by profit contribution
 - Product-level sales and cost comparison
 
-![Product Overview](screenshots/02_business_overview_product.png)
+02_business_overview_product..png
 
 ### 3. Business Analysis
 
@@ -95,8 +95,8 @@ The Nassau Candy wants to identify its most profitable products and improve the 
 - Top 10 cost-heavy products
 - Division-wise cost vs. gross profit comparison
 
-![Business Analysis](screenshots/03_business_analysis_cost.png)
-![Business Analysis](screenshots/03_business_analysis_profit.png)
+03_business_analysis_cost..png
+04_business_analysis_profit..png
 
 ## Business Recommendations
 
