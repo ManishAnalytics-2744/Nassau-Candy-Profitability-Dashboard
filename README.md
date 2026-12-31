@@ -24,7 +24,7 @@ The Nassau Candy wants to identify its most profitable products and improve the 
 
 ## Key Findings
 
-- Chocolate is the highest revenue-generating division, contributing approximately $128K in total sales, making it the primary driver of business revenue
+- Chocolate is the highest revenue-generating division, contributing approximately $128K in total sales, making it the primary driver of business revenue.
 – Analysed $138K revenue and $91K profit (65.9% margin) across 15 products using rows of synthetic data.
 – Found Chocolate drives ~93% of revenue, showing high dependence on one division.
 – Found 5 Wonka Bars drive ~95% of profit (Pareto analysis), a key concentration risk.
